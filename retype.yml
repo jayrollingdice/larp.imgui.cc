@@ -1,0 +1,44 @@
+# -----------------------------------------------------------------------------
+# Powered by Retype
+# -----------------------------------------------------------------------------
+
+url: larp.imgui.cc
+
+start:
+    pro: true
+
+meta:
+  title: " | proxy"
+
+breadcrumb:
+  enabled: true
+  home: ":icon-home:"
+  separator: "|"
+
+# -----------------------------------------------------------------------------
+
+branding:
+  title: Fiddler Guide
+  logo: assets/cartii.jpg
+
+  colors:
+    label:
+      text: "#7700ff"
+      background: "#0f0f0f"
+
+# -----------------------------------------------------------------------------
+
+links:
+  - text: Patreon
+    link: https://patreon.com/fastflags
+    icon: feed-heart
+
+# -----------------------------------------------------------------------------
+
+footer:
+  copyright: "© Copyright {{ year }} – imgui.cc – All rights reserved."
+
+# -----------------------------------------------------------------------------
+  
+input: .
+output: .retype
