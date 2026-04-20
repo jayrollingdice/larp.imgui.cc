@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://docs.example.com/sitemap.xml
+Sitemap: https://larp.imgui.cc/sitemap.xml
